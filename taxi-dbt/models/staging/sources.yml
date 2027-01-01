@@ -1,0 +1,6 @@
+sources:
+  - name: mentah
+    schema: main
+    tables:
+      - name: raw_trips
+      - name: raw_zones

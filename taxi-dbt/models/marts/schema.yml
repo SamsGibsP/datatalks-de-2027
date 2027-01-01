@@ -1,0 +1,12 @@
+models:
+  - name: trip_harian
+    columns:
+      - name: tanggal
+        data_tests:
+          - not_null
+      - name: wilayah
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                                values: ["Manhattan", "Queens", "Brooklyn", "Bronx", "Staten Island", "EWR", "Tidak diketahui", "Luar NYC"]
